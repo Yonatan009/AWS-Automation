@@ -1,0 +1,64 @@
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+env/
+ENV/
+
+# --- Local environment files ---
+.env
+.env.*
+*.pem
+
+# --- AWS CLI config (safety) ---
+.aws/
+credentials.csv
+
+# --- Terraform state files ---
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# --- Terraform working directory ---
+.terraform/
+terraform_workspace/.terraform/
+terraform_workspace/.terraform.lock.hcl
+
+# --- Terraform crash logs and plan cache ---
+crash.log
+crash.*.log
+*.tfplan
+
+# --- Screenshots (optional, only keep for README) ---
+screenshots/*.png
+screenshots/*.jpg
+
+# --- Editor & OS files ---
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Python cache & logs ---
+*.log
+*.out
+*.err
+*.tmp
+*.cache/
+
+# --- Jupyter Notebooks (if used) ---
+.ipynb_checkpoints/
+
+# --- Pytest cache ---
+.pytest_cache/
+
+# --- Backup files ---
+*~
+*.bak
+*.swp
+*.swo
